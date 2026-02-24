@@ -1,0 +1,113 @@
+.footer {
+  background: linear-gradient(to right, #355c7d, #6b8e23);
+  color: white;
+  padding-top: 50px;
+}
+
+/* CONTAINER - grid with balanced columns */
+.footer-container {
+  display: grid;
+  grid-template-columns: 2.2fr 1.2fr 1.2fr 1.4fr;  /* adjusted for better fit */
+  gap: 30px; /* reduced from 50px for tighter alignment */
+  padding: 0 40px 40px 40px;
+  max-width: 1300px;
+  margin: 0 auto; /* center the entire footer content */
+}
+
+/* ALL COLUMNS */
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  text-align: left; /* explicit left alignment */
+}
+
+/* LEFT COLUMN */
+.footer-about {
+  max-width: 380px;
+}
+
+/* LOGO */
+.footer-logo {
+  margin-bottom: 15px;
+  line-height: 0; /* remove extra space */
+}
+
+.footer-logo img {
+  width: 220px; /* slightly smaller for better fit */
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* TEXT under logo */
+.footer-text {
+  line-height: 1.7;
+  font-size: 14px;
+  color: rgba(255,255,255,0.9);
+  margin-top: 5px;
+}
+
+/* HEADINGS - all start at same visual level */
+.footer-col h4 {
+  margin: 0 0 18px 0; /* remove top margin so headings align with logo top */
+  font-size: 20px;
+  font-weight: 600;
+  position: relative;
+  padding-left: 0;
+}
+
+/* LISTS */
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  color: rgba(255,255,255,0.9);
+  transition: 0.2s;
+  line-height: 1.5;
+}
+
+.footer-col ul li:hover {
+  color: white;
+  transform: translateX(3px);
+}
+
+/* CONTACT SECTION - preserve line breaks */
+.contact-info li {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+/* BOTTOM BAR */
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.3);
+  padding: 18px 40px;
+  text-align: left;
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr; /* two columns on tablets */
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr; /* single column on mobile */
+  }
+  .footer-bottom {
+    text-align: center;
+  }
+}

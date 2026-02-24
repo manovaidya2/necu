@@ -1,0 +1,108 @@
+/* Reset and Container */
+.navbar-container {
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Top Bar Styling */
+.top-bar {
+  width: 100%;
+  background: linear-gradient(to right, #2c5e77 0%, #4a7c59 50%, #7a9e4d 100%);
+  color: white;
+  padding: 10px 0;
+}
+
+.top-bar-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 30px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Main Nav Styling */
+.main-nav {
+  width: 100%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 15px 0;
+}
+
+.nav-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo Section */
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img {
+  height: 50px;
+  width: auto;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.university-name {
+  font-size: 18px;
+  color: #1a365d;
+  margin: 0;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.tagline {
+  font-size: 12px;
+  color: #2c5e77;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Menu Items */
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #1a365d;
+  font-weight: 700;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #4a7c59;
+}
+
+.nav-link.active {
+  color: #63b3ed; /* Light blue color from image */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .nav-menu {
+    gap: 20px;
+  }
+}

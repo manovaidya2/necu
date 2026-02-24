@@ -1,0 +1,85 @@
+.faculties {
+  padding: 60px 40px 0px 40px;
+  background: #f5f7fa;
+}
+
+/* TITLE */
+.faculties-title {
+  text-align: center;
+  font-size: 44px;
+  font-weight: 800;
+  color: #1e2a5a;
+  margin-bottom: 40px;
+}
+
+/* GRID */
+.faculties-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.faculty-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+/* IMAGE - fixed height */
+.faculty-image {
+  height: 170px;
+  overflow: hidden;
+}
+
+.faculty-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* TEXT - uniform box */
+.faculty-text {
+  padding: 10px 15px;
+  font-size: 15px; /* slightly smaller */
+  font-weight: 600;
+  color: #1e2a5a;
+  background: #f1f1f1;
+  transition: 0.3s;
+  text-align: center;
+  height: 100px; /* fixed height for all boxes */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.4;
+  word-break: break-word; /* ensures long words wrap */
+}
+
+/* HOVER EFFECT */
+.faculty-card:hover .faculty-text {
+  background: #1e3a8a;
+  color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .faculties-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .faculties-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .faculties-container {
+    grid-template-columns: 1fr;
+  }
+}
