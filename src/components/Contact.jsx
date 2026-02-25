@@ -37,7 +37,7 @@ const Contact = () => {
   {/* EMAIL BELOW */}
   <div className="contact-block">
     <h4>Email</h4>
-    <p>counselllingapex@gmail.com</p>
+    <p>counsellingapex@gmail.com</p>
   </div>
 
 </div>
