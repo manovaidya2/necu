@@ -50,11 +50,11 @@ const Footer = () => {
           <h4>Contact Us</h4>
           <ul className="contact-info">
             <li>
-              📍 Burma Block, Dimapur<br/>
-              City: Dimapur<br/>
-              State: Uttar Pradesh<br/>
-              District: Gautam Buddha Nagar<br/>
-              Pin: 797112
+              📍 Burma Block, NECU<br/>
+              Dimapur<br/>
+              Burma Block, Dimapur
+              Uttar Pradesh,Gautam Buddha Nagar,797112 <br/>
+             
             </li>
             <li>📞 8860247763</li>
             <li>✉ counsellingapex@gmail.com</li>
