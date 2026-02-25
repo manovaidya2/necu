@@ -8,16 +8,31 @@ const Footer = () => {
       <div className="footer-container">
 
         {/* LEFT - LOGO + TEXT */}
-        <div className="footer-col footer-about">
-          <div className="footer-logo">
-            <img src="https://necu.ac.in/assets/images/footer-logo.png" alt="NECU" />
-          </div>
-          <p className="footer-text">
-            Three years after Asom (Assam) had come under the control of the British,
-            the Baptist Missionary Society (B.M.S) or the English Baptists through
-            the Serampore Mission, opened a school at Guwahati in 1826.
-          </p>
-        </div>
+       <div className="footer-col footer-about">
+  <div className="footer-logo">
+    <img
+      src="https://necu.ac.in/assets/images/footer-logo.png"
+      alt="NECU"
+    />
+   <p
+  style={{
+    marginTop: "8px",
+    fontSize: "14px",
+    fontWeight: "600",
+    letterSpacing: "1px",
+    textAlign: "left"
+  }}
+>
+  NORTH EAST CHRISTIAN UNIVERSITY
+</p>
+  </div>
+
+  <p className="footer-text">
+    Three years after Asom (Assam) had come under the control of the British,
+    the Baptist Missionary Society (B.M.S) or the English Baptists through
+    the Serampore Mission, opened a school at Guwahati in 1826.
+  </p>
+</div>
 
         {/* QUICK LINKS */}
         <div className="footer-col">
@@ -53,7 +68,7 @@ const Footer = () => {
               📍 Burma Block, NECU<br/>
               Dimapur<br/>
               Burma Block, Dimapur
-              Uttar Pradesh,Gautam Buddha Nagar,797112 <br/>
+                UTTAR PRADESH,GAUTAM BUDDHA NAGAR,Pin 797112 <br/>
              
             </li>
             <li>📞 8860247763</li>

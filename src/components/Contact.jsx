@@ -18,11 +18,13 @@ const Contact = () => {
     <div className="contact-block">
       <h4>Address</h4>
       <p>
-        Buruma Block, Dimapur<br/>
-        City: Dimapur<br/>
-        State: Uttar Pradesh<br/>
-        District: Gautam Buddha Nagar<br/>
-        Pin: 797112
+  
+              📍 Burma Block, NECU<br/>
+              Dimapur<br/>
+              Burma Block, Dimapur
+              UTTAR PRADESH,GAUTAM BUDDHA NAGAR,Pin 797112 <br/>
+             
+          
       </p>
     </div>
 
